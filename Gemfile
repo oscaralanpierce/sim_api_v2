@@ -26,7 +26,7 @@ gem 'rack-cors', '~> 3.0.0'
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
-  gem 'debug', '~> 1.11.1', platforms: %i[mri windows], require: 'debug/prelude'
+  gem 'debug', '~> 1.13.1', platforms: %i[mri windows], require: 'debug/prelude'
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem 'rubocop-rails-omakase', '~> 1.1.0', require: false
